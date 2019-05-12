@@ -1,6 +1,6 @@
-Welcome to the Angular-Full-Stack wiki!
+Welcome to the MEAN-Full-Stack wiki!
 
-This wiki is created by the author of this repository to help you understand this project.
+This wiki is provided by the author of this repository to help you understand this project.
 
 ### Why Angular Full Stack?
 * Have a complete full stack application using the latest Angular.
