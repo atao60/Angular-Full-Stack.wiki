@@ -40,8 +40,8 @@ This wiki is provided by the author of this repository to help you understand th
 * Install your library using `npm i jquery --save`.
 * Edit `angular.json` file and add the path of jquery to the `scripts` and/or `styles` array.
 
-### Deploy: what does `postinstall` script do?
-* The `postinstall` script is executed after all dependencies are installed and it's used to compile TypeScript to JavaScript and to create the production bundle on Heroku server. In this way you don't need to push the `dist` folder.
+### Google Fonts: what does `postinstall` script do?
+* The `postinstall` script is executed after all dependencies are installed and it's used to load and install the required fonts. To install a new font, just create a new script as the 'lato-fonts:install' one and add it to 'fonts:install'.
 
 ### Deploy: why I've to move some devDependencies to dependencies?
 * You have to move them because you need to install that packages on the remote server, otherwise commands like `tsc` and `ng` wouldn't work.
