@@ -17,7 +17,7 @@ This wiki is provided by the author of this repository to help you understand th
 * `nodemon`: runs backend app.js file (generated using tsc) while [watching](https://github.com/remy/nodemon) for changes.
 * All the previous commands are executed [concurrently](https://github.com/kimmobrunfeldt/concurrently).
 
-### What does `npm run prod` do?
+### What does `npm run stage:start` do?
 * `mongod`: same as above.
 * `ng build -aot -prod`: builds the app using [AOT](https://angular.io/docs/ts/latest/cookbook/aot-compiler.html) and generates a production bundle in `dist` folder.
 * `tsc -p server`: same as above, but doesn't watch for changes.
