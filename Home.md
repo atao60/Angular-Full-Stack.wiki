@@ -7,8 +7,11 @@ This wiki is provided by the author of this repository to help you understand th
 * Use one language (TypeScript) for the whole stack.
 
 ### How did you create this project?
-* Most part of the frontend is automatically generated using [Angular CLI](https://cli.angular.io).
-* The backend and the rest is made from scratch.
+* Fork it from [DavideViolante/Angular-Full-Stack](https://github.com/DavideViolante/Angular-Full-Stack):
+  * Most part of the frontend is automatically generated using [Angular CLI](https://cli.angular.io).
+  * The backend and the rest is made from scratch.
+* Add wished features (Google Fonts, Ng-bootstrap, ...).
+* Remove unnecessary dependencies, e.g. jQuery.
 
 ### What does `npm run dev:start` do?
 * `mongod`: runs MongoDB daemon, so a local MongoDB database.
