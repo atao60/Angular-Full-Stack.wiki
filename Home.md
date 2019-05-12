@@ -10,9 +10,9 @@ This wiki is provided by the author of this repository to help you understand th
 * Most part of the frontend is automatically generated using [Angular CLI](https://cli.angular.io).
 * The backend and the rest is made from scratch.
 
-### What does `npm run dev` do?
+### What does `npm run dev:start` do?
 * `mongod`: runs MongoDB daemon, so a local MongoDB database.
-* `ng serve -pc proxy.conf.json --open`: builds the app, [serves it](https://github.com/angular/angular-cli/wiki/serve) from memory, watches for changes and open it in the browser. It uses a [proxy](https://github.com/angular/angular-cli/wiki/stories-proxy) for the backend server.
+* `ng serve -pc proxy.conf.json`: builds the app, [serves it](https://github.com/angular/angular-cli/wiki/serve) from memory, watches for changes (but neither open it in the browser or ... serve coffee). It uses a [proxy](https://github.com/angular/angular-cli/wiki/stories-proxy) for the backend server.
 * `tsc -w -p server`: [compiles TypeScript](https://www.typescriptlang.org/docs/handbook/compiler-options.html) into JavaScript from `server` folder to `dist/server` folder. It also watches for changes.
 * `nodemon`: runs backend app.js file (generated using tsc) while [watching](https://github.com/remy/nodemon) for changes.
 * All the previous commands are executed [concurrently](https://github.com/kimmobrunfeldt/concurrently).
